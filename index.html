@@ -1,267 +1,153 @@
 <!DOCTYPE html>
-<html lang="no">
-
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Herman | Portfolio</title>
+    <title>Herman Aas</title>
 
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 
 <body>
 
-    <nav>
-        <div class="logo">HERMAN</div>
+    <!-- Background -->
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <div class="ambient ambient-three"></div>
 
-        <div class="nav-links">
-            <a href="#about">About</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
+
+    <!-- Navigation -->
+    <header class="navbar">
+
+        <!-- HA Contact Bubble -->
+        <div class="contact-bubble">
+
+            <button class="contact-trigger">
+                HA
+            </button>
+
+            <div class="contact-menu">
+
+                <a
+                    href="https://no.linkedin.com/in/herman-aas-484a50435"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    LinkedIn ↗
+                </a>
+
+                <a href="mailto:herman.aas12@gmail.com">
+                    Email ↗
+                </a>
+
+            </div>
+
         </div>
-    </nav>
+
+
+        <!-- Navigation links -->
+        <nav>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+    </header>
 
 
     <main>
 
+        <!-- =========================
+             HERO
+        ========================== -->
+
         <section class="hero">
 
-            <p class="small-text">ENERGY & PETROLEUM ENGINEERING</p>
+            <div class="hero-glass">
 
-            <h1>
-                Hei, jeg er <span>Herman.</span>
-            </h1>
+                <h1 class="hero-title">
+                    Herman Aas
+                </h1>
 
-            <p class="intro">
-                Student ved Universitetet i Stavanger med interesse for
-                energi, petroleum og teknologi.
-            </p>
+                <p class="hero-description">
+                    Energy & Petroleum Engineering student
+                    at the University of Stavanger.
+                </p>
 
-            <div class="buttons">
-                <a href="#projects" class="button">Se prosjekter</a>
-                <a href="#contact" class="button secondary">Kontakt meg</a>
             </div>
 
         </section>
 
 
-        <section id="about">
+        <!-- =========================
+             ABOUT
+        ========================== -->
 
-    <p class="section-label">01 — OM MEG</p>
+        <section id="about" class="section">
 
-    <h2>Teknisk student med interesse for energi og teknologi.</h2>
+            <div class="section-number">
+                01
+            </div>
 
-    <p class="about-text">
-        Jeg studerer energi og petroleum ved Universitetet i Stavanger.
-        Jeg er interessert i hvordan teknologi kan brukes til å løse
-        praktiske problemer, og liker spesielt godt programmering og
-        tekniske problemstillinger.
-    </p>
+            <div class="section-main">
 
-    <div class="about-grid">
-
-        <div class="about-item">
-            <h3>Utdanning</h3>
-            <p>
-                Energi og petroleum<br>
-                Universitetet i Stavanger
-            </p>
-        </div>
-
-        <div class="about-item">
-            <h3>Interesser</h3>
-            <p>
-                Energi<br>
-                Petroleum<br>
-                Programmering
-            </p>
-        </div>
-
-        <div class="about-item">
-            <h3>Teknologi</h3>
-            <p>
-                Python<br>
-                HTML & CSS<br>
-                GitHub
-            </p>
-        </div>
-
-    </div>
-
-</section>
-
-<section id="experience">
-
-    <p class="section-label">02 — ERFARING</p>
-
-    <h2>Bakgrunn</h2>
-
-    <div class="timeline">
-
-        <div class="timeline-item">
-            <span class="timeline-date">Nå</span>
-
-            <div>
-                <h3>Energi og petroleum</h3>
-                <p>
-                    Universitetet i Stavanger
+                <p class="section-kicker">
+                    About
                 </p>
-                <p>
-                    Bachelorstudent med fokus på energi, petroleum,
-                    teknologi og tekniske fag.
+
+                <p class="about-text">
+                    21-year-old student currently studying
+                    Energy & Petroleum Engineering at the
+                    University of Stavanger.
                 </p>
+
             </div>
-        </div>
+
+        </section>
 
 
-        <div class="timeline-item">
-            <span class="timeline-date">Tidligere</span>
+        <!-- =========================
+             CONTACT
+        ========================== -->
 
-            <div>
-                <h3>Boreoperatør</h3>
-                <p>
-                    Erfaring fra offshorearbeid i Nordsjøen.
+        <section id="contact" class="contact-section">
+
+            <div class="contact-glass">
+
+                <p class="section-kicker">
+                    Contact
                 </p>
-                <p>
-                    Praktisk erfaring fra boreoperasjoner og
-                    arbeid i et teknisk miljø.
-                </p>
-            </div>
-        </div>
 
-    </div>
+                <div class="contact-links">
 
-</section>
+                    <a href="mailto:herman.aas12@gmail.com">
+                        herman.aas12@gmail.com
+                    </a>
 
-        <section id="projects">
+                    <a
+                        href="https://no.linkedin.com/in/herman-aas-484a50435"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        LinkedIn <span>↗</span>
+                    </a>
 
-    <p class="section-label">03 — PROSJEKTER</p>
+                </div>
 
-    <h2>Ting jeg har jobbet med.</h2>
-
-    <div class="projects">
-
-
-        <div class="project-card">
-
-            <div class="project-number">01</div>
-
-            <h3>Brønntrykk-kalkulator</h3>
-
-            <p>
-                Et Python-program som beregner trykk i en brønn
-                basert på dybde og fluiddensitet.
-            </p>
-
-            <div class="technologies">
-                <span>Python</span>
-                <span>Tkinter</span>
-                <span>PyInstaller</span>
             </div>
 
-            <a href="#" class="project-link">
-                Se prosjekt →
-            </a>
-
-        </div>
-
-
-        <div class="project-card">
-
-            <div class="project-number">02</div>
-
-            <h3>Python-prosjekter</h3>
-
-            <p>
-                Forskjellige programmeringsprosjekter og oppgaver
-                utviklet gjennom studiene.
-            </p>
-
-            <div class="technologies">
-                <span>Python</span>
-                <span>NumPy</span>
-                <span>Matplotlib</span>
-            </div>
-
-            <a href="#" class="project-link">
-                Se prosjekt →
-            </a>
-
-        </div>
-
-
-        <div class="project-card">
-
-            <div class="project-number">03</div>
-
-            <h3>Portfolio Website</h3>
-
-            <p>
-                Denne nettsiden. Bygget fra scratch for å lære
-                HTML, CSS og webutvikling.
-            </p>
-
-            <div class="technologies">
-                <span>HTML</span>
-                <span>CSS</span>
-                <span>GitHub</span>
-            </div>
-
-            <a href="#" class="project-link">
-                Se prosjekt →
-            </a>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-        <section id="contact">
-
-    <p class="section-label">04 — KONTAKT</p>
-
-    <h2>La oss ta kontakt.</h2>
-
-    <p class="contact-text">
-        Har du spørsmål, ønsker du å diskutere et prosjekt,
-        eller vil du bare komme i kontakt? Send meg gjerne en melding.
-    </p>
-
-    <div class="contact-links">
-
-        <a href="mailto:herman.aas12@gmail.com" class="contact-link">
-            <span>E-post</span>
-            <strong>herman.aas12@gmail.com</strong>
-        </a>
-
-        <a href="#" class="contact-link">
-            <span>LinkedIn</span>
-            <strong>LinkedIn →</strong>
-        </a>
-
-        <a href="#" class="contact-link">
-            <span>GitHub</span>
-            <strong>GitHub →</strong>
-        </a>
-
-    </div>
-
-</section>
-
-
-<footer>
-
-    <p>© 2026 Herman</p>
-
-    <p>Built with HTML & CSS</p>
-
-</footer>
+        </section>
 
     </main>
 
-</body>
 
+    <!-- Footer -->
+
+    <footer>
+        <span>Herman Aas</span>
+        <span>Stavanger, Norway · 2026</span>
+    </footer>
+
+</body>
 </html>
