@@ -1,1 +1,0 @@
-// Dark theme is now the only portfolio theme. No theme switch is needed.\n
