@@ -1,0 +1,13 @@
+ :root {
+  color-scheme: dark;
+  --bg: #151918; --surface: #1d2421; --surface-2: #222b27;
+  --text: #eef0e9; --muted: #a0aaa2; --subtle: #69756d;
+  --line: rgba(230,238,230,.12); --accent: #b4c7a5; --accent-strong: #c7d7ba;
+  --header: rgba(21,25,24,.78); --shadow: 0 24px 80px rgba(0,0,0,.18);
+  --font: "Manrope", sans-serif; --mono: "DM Mono", monospace;
+  --max: 1180px; --ease: cubic-bezier(.2,.7,.2,1);
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 100px; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--font); transition: background .35s ease, color .35s ease; }
+::selection { background: var(--accent); color: #151918; }
